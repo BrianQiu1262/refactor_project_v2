@@ -1,0 +1,11 @@
+torch
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+PyWavelets
+einops
+PyYAML
+tqdm
+reformer-pytorch

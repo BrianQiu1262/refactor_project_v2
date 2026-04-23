@@ -1,0 +1,46 @@
+seed: 45
+device: auto
+
+data:
+  file_paths:
+    - ./训练集/李芳霖归一化数据集.csv
+    - ./训练集/刘洋归一化数据集4.csv
+    - ./训练集/李亚宁归一化数据集.csv
+  window_size: 500
+  hop_size: 100
+  nmf_rank: 2
+  num_splits: 100
+  test_size: 10
+  split_seed: 1
+  batch_size: 128
+
+model:
+  input_feature1: 2
+  input_feature2: 8
+  kernel_size1: 3
+  kernel_size2: 15
+  output_features: 2
+  dropout_prob: 0.4
+  cnnout: 32
+  itransformer:
+    seq_len: 32
+    pred_len: 1
+    d_model: 32
+    dropout: 0.2
+    e_layers: 1
+    n_heads: 1
+    d_ff: 128
+    activation: relu
+    enc_in: 4
+    factor: 1
+    use_norm: false
+    output_attention: false
+    task_name: null
+    embed: null
+    freq: null
+
+train:
+  epochs: 30
+  lr: 0.001
+  early_stop_patience: 10
+  val_interval: 1
